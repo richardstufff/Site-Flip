@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MiChlo Web Solutions - Professional websites for small businesses in Trinidad, Tobago, USVI, and the Caribbean. Modern, affordable, fast.">
+    <title>MiChlo Web Solutions | Professional Websites for Small Business</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-gray-900 font-[Inter]">
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-indigo-500/20 group-hover:shadow-indigo-500/40 transition-shadow duration-300">
+                        M
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-white">MiChlo<span class="text-indigo-400">Web</span></span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#services" class="text-white/80 hover:text-white transition-colors duration-200 text-sm font-medium">Services</a>
+                    <a href="#about" class="text-white/80 hover:text-white transition-colors duration-200 text-sm font-medium">About</a>
+                    <a href="#process" class="text-white/80 hover:text-white transition-colors duration-200 text-sm font-medium">Process</a>
+                    <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-indigo-700 font-semibold text-sm hover:bg-indigo-50 transition-all duration-200 shadow-lg shadow-white/10">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        Message Us
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="menuToggle" class="md:hidden text-white p-2" aria-label="Toggle menu">
+                    <svg id="hamburgerIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden absolute top-20 left-0 w-full bg-gray-900/95 backdrop-blur-xl border-t border-white/10">
+            <div class="px-6 py-6 space-y-4">
+                <a href="#services" class="block text-white/80 hover:text-white text-lg font-medium mobile-link">Services</a>
+                <a href="#about" class="block text-white/80 hover:text-white text-lg font-medium mobile-link">About</a>
+                <a href="#process" class="block text-white/80 hover:text-white text-lg font-medium mobile-link">Process</a>
+                <a href="#contact" class="block w-full text-center px-5 py-3 rounded-full bg-indigo-600 text-white font-semibold text-lg">
+                    <i class="fab fa-whatsapp mr-2"></i>Message Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="relative min-h-screen flex items-center overflow-hidden bg-gray-950">
+        <!-- Animated background grid -->
+        <div class="absolute inset-0 bg-[linear-gradient(rgba(99,102,241,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(99,102,241,0.03)_1px,transparent_1px)] bg-[size:64px_64px]"></div>
+
+        <!-- Gradient orbs -->
+        <div class="absolute top-1/4 -left-32 w-96 h-96 bg-indigo-600/20 rounded-full blur-[128px] animate-pulse-slow"></div>
+        <div class="absolute bottom-1/4 -right-32 w-96 h-96 bg-violet-600/15 rounded-full blur-[128px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-24">
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-sm font-medium mb-8 animate-fade-in">
+                    <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                    Based in San Fernando, Trinidad
+                </div>
+
+                <!-- Heading -->
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black leading-[1.05] tracking-tight text-white mb-6 animate-fade-in">
+                    We Build Websites<br>
+                    <span class="bg-gradient-to-r from-indigo-400 via-violet-400 to-purple-400 bg-clip-text text-transparent">That Grow Businesses</span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 animate-fade-in" style="animation-delay: 0.2s;">
+                    Professional, modern websites for small businesses in Trinidad, the Caribbean, and beyond.
+                    No page builders. No templates. Hand-coded, lightning-fast, and built to convert.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in" style="animation-delay: 0.4s;">
+                    <a href="#contact" class="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold text-base hover:from-indigo-500 hover:to-violet-500 transition-all duration-200 shadow-2xl shadow-indigo-600/25 hover:shadow-indigo-600/40">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        Message a Programmer
+                        <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#services" class="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-white/10 text-white/80 font-medium text-base hover:bg-white/5 transition-all duration-200">
+                        View Our Services
+                        <i class="fas fa-chevron-down text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Trust indicators -->
+                <div class="mt-16 pt-12 border-t border-white/5 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 animate-fade-in" style="animation-delay: 0.6s;">
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fas fa-bolt text-indigo-400"></i>
+                        <span>24hr turnaround</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fas fa-mobile-screen text-indigo-400"></i>
+                        <span>Mobile-first design</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fas fa-message text-indigo-400"></i>
+                        <span>Unlimited revisions</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fas fa-hand-holding-dollar text-indigo-400"></i>
+                        <span>Affordable pricing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 rounded-full border-2 border-white/20 flex items-start justify-center pt-2">
+                <div class="w-1.5 h-1.5 rounded-full bg-white/60 animate-scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SOCIAL PROOF ==================== -->
+    <section class="py-16 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <p class="text-center text-sm font-medium text-gray-500 uppercase tracking-widest mb-8">Trusted by businesses across the Caribbean</p>
+            <div class="flex flex-wrap items-center justify-center gap-x-16 gap-y-8 text-gray-400">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-star text-amber-400"></i>
+                    <i class="fas fa-star text-amber-400"></i>
+                    <i class="fas fa-star text-amber-400"></i>
+                    <i class="fas fa-star text-amber-400"></i>
+                    <i class="fas fa-star text-amber-400"></i>
+                    <span class="ml-2 text-sm font-medium text-gray-600">5.0 Average Rating</span>
+                </div>
+                <div class="text-lg font-bold text-gray-700">
+                    <span class="text-indigo-600">50+</span> Projects Delivered
+                </div>
+                <div class="text-lg font-bold text-gray-700">
+                    <span class="text-indigo-600">100%</span> Satisfaction
+                </div>
+                <div class="text-lg font-bold text-gray-700">
+                    <span class="text-indigo-600">24hr</span> Average Turnaround
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="py-24 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-20">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 text-sm font-semibold mb-6">What We Do</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">Websites That Work<br><span class="text-indigo-600">For Your Business</span></h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    We build modern, hand-coded websites that look premium, load instantly, and actually bring in customers.
+                    No bloated page builders. No unnecessary complexity. Just results.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-indigo-500/20">
+                        <i class="fas fa-window-maximize"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">New Business Website</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Full website built from scratch. Hand-coded HTML/CSS/JS. Mobile-first, SEO-optimized, lightning fast. Perfect for businesses without a web presence.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">Starting at $297</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-emerald-500/20">
+                        <i class="fas fa-rotate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Site Redesign & Upgrade</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Already have a site but it looks outdated or doesn't work on mobile? We'll rebuild it into something modern, fast, and professional.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">Starting at $397</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-amber-500/20">
+                        <i class="fas fa-plus-circle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Add Pages & Features</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Need a new page, a booking form, a gallery, or an online menu? We add it fast. Just message us what you need and we handle the rest.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">Starting at $97</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-blue-500/20">
+                        <i class="fas fa-gear"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Maintenance & Updates</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Keep your site fresh. We handle content changes, updates, security, and performance optimization. You focus on running your business.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">From $50/month</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-rose-500/20">
+                        <i class="fas fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">SEO Optimization</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Get found on Google. We optimize your site structure, content, and metadata so customers in your area can find you when they search.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">Starting at $147</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="group relative p-8 rounded-2xl bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-2xl hover:shadow-indigo-500/5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-500 to-fuchsia-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-purple-500/20">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Full Package</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Site build, hosting, domain, SEO, maintenance, and unlimited support. Everything included in one flat monthly fee. No surprises.</p>
+                    <p class="mt-4 text-sm font-semibold text-indigo-600">From $97/month</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY US ==================== -->
+    <section class="py-24 lg:py-32 bg-gray-950">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-20">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-500/10 text-indigo-300 text-sm font-semibold mb-6 border border-indigo-500/20">Why MiChlo Web</span>
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Built Different.<br><span class="text-indigo-400">Delivered Fast.</span></h2>
+                <p class="text-lg text-gray-400 leading-relaxed">
+                    We don't use drag-and-drop builders or pre-made themes. Every site we build is hand-coded from scratch —
+                    cleaner code, faster load times, and a design that's uniquely yours.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="flex gap-5 p-8 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl flex-shrink-0">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2">24-Hour Turnaround</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Message us what you need and we get back to you within hours. Most sites go live within 24 hours of approval. We're always available.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-8 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl flex-shrink-0">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2">Hand-Coded, Not Pasted</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">No WordPress, no Wix, no Squarespace. We write real HTML, CSS, and JavaScript. Your site loads in under 2 seconds and scores 95+ on Lighthouse.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-8 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400 text-xl flex-shrink-0">
+                        <i class="fas fa-mobile-screen"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2">Mobile-First Design</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Most of your customers browse on their phones. We design for mobile first, then scale up. Your site will look incredible on every device.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-8 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/20 flex items-center justify-center text-rose-400 text-xl flex-shrink-0">
+                        <i class="fas fa-message"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2">Direct Communication</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Message a programmer directly on WhatsApp. Tell us what you need. No salespeople, no account managers, no runaround. Fast, clear, honest.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROCESS ==================== -->
+    <section id="process" class="py-24 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-20">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 text-sm font-semibold mb-6">How It Works</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">From Idea to Live Site<br><span class="text-indigo-600">In 3 Simple Steps</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Step 1 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-full bg-indigo-50 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-black text-indigo-600">01</span>
+                    </div>
+                    <div class="w-12 h-0.5 bg-indigo-200 mx-auto mb-6 hidden md:block"></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Message Us</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Send us a WhatsApp message with your business name, what you do, and what kind of site you need. We'll respond within hours.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-full bg-indigo-50 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-black text-indigo-600">02</span>
+                    </div>
+                    <div class="w-12 h-0.5 bg-indigo-200 mx-auto mb-6 hidden md:block"></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">We Build It</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">We hand-code your site and send you a live preview link within 24 hours. You review, we tweak, you approve. Simple.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-full bg-indigo-50 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-black text-indigo-600">03</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">You Go Live</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">We deploy your site to your own domain. You start showing up in Google searches. More customers find you every day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="py-24 lg:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 text-sm font-semibold mb-6">About Us</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">Small Business<br><span class="text-indigo-600">Web Specialists</span></h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        We're a small web development operation based in <strong class="text-gray-900">San Fernando, Trinidad</strong>.
+                        We build modern, professional websites for small businesses that need an online presence but don't want
+                        to pay agency prices or get locked into complicated page builders.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Every site we build is hand-coded from scratch — clean, fast, and tailored to your business.
+                        No templates. No bloat. No monthly fees for things you don't need.
+                        Just a great website that works on every device and brings in customers.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                            <i class="fas fa-check-circle text-emerald-500"></i>
+                            <span>Trinidad-based</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                            <i class="fas fa-check-circle text-emerald-500"></i>
+                            <span>Hand-coded sites</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                            <i class="fas fa-check-circle text-emerald-500"></i>
+                            <span>24hr turnaround</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                            <i class="fas fa-check-circle text-emerald-500"></i>
+                            <span>No contracts</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="relative z-10 p-8 rounded-3xl bg-white shadow-2xl border border-gray-100">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white text-2xl font-bold shadow-lg">M</div>
+                            <div>
+                                <div class="font-bold text-gray-900">MiChlo Web Solutions</div>
+                                <div class="text-sm text-gray-500">San Fernando, Trinidad</div>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50">
+                                <i class="fas fa-envelope text-indigo-600 w-5"></i>
+                                <span class="text-sm text-gray-700">richard.stufff@gmail.com</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50">
+                                <i class="fab fa-whatsapp text-emerald-500 w-5 text-lg"></i>
+                                <span class="text-sm text-gray-700">1-868-343-5766 (WhatsApp only)</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50">
+                                <i class="fas fa-clock text-amber-500 w-5"></i>
+                                <span class="text-sm text-gray-700">Response in under 24 hours</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50">
+                                <i class="fas fa-location-dot text-rose-500 w-5"></i>
+                                <span class="text-sm text-gray-700">San Fernando, Trinidad & Tobago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative element -->
+                    <div class="absolute -bottom-4 -right-4 w-full h-full rounded-3xl border-2 border-dashed border-indigo-200 -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section id="contact" class="py-24 lg:py-32 bg-gray-950 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(99,102,241,0.1)_0%,transparent_70%)]"></div>
+        <div class="relative max-w-3xl mx-auto px-6 lg:px-8 text-center">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-500/10 text-indigo-300 text-sm font-semibold mb-6 border border-indigo-500/20">Get Started Today</span>
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Need a Website?<br><span class="text-indigo-400">Let's Talk.</span></h2>
+            <p class="text-lg text-gray-400 mb-10 max-w-xl mx-auto leading-relaxed">
+                Message a programmer directly on WhatsApp. Tell us your business name, what you do,
+                and what kind of site you need. We'll respond within hours — not days.
+            </p>
+            <a href="https://wa.me/18683435766?text=Hi%20MiChlo%20Web!%20I%27m%20interested%20in%20getting%20a%20website%20for%20my%20business." target="_blank" class="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold text-lg hover:from-green-400 hover:to-emerald-500 transition-all duration-200 shadow-2xl shadow-green-600/25 hover:shadow-green-600/40">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                Message a Programmer
+                <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+            </a>
+            <p class="mt-6 text-sm text-gray-500">
+                <i class="fas fa-reply mr-1"></i> We'll reply within 24 hours — usually much faster
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="py-24 lg:py-32 bg-white">
+        <div class="max-w-3xl mx-auto px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center mb-16">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 text-sm font-semibold mb-6">FAQ</span>
+                <h2 class="text-4xl font-black text-gray-900">Common Questions</h2>
+            </div>
+
+            <div class="space-y-4" id="faq">
+                <div class="faq-item rounded-2xl border border-gray-100 overflow-hidden">
+                    <button class="faq-question w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
+                        <span>How long does it take to build a website?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                        Most sites go live within 24 hours of approval. A simple single-page site can be ready the same day.
+                        More complex projects take 2-3 days. We'll give you a clear timeline before we start.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-gray-100 overflow-hidden">
+                    <button class="faq-question w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
+                        <span>Do I need to pay monthly?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                        No. You can pay once and own the site outright. We also offer optional maintenance plans
+                        starting at $50/month if you want ongoing updates, hosting, and support. No contracts — cancel anytime.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-gray-100 overflow-hidden">
+                    <button class="faq-question w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
+                        <span>Can I update the site myself later?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                        Yes — or we can do it for you. We build clean, well-organized code that's easy to edit.
+                        If you prefer, just message us on WhatsApp and we'll make changes within 24 hours.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-gray-100 overflow-hidden">
+                    <button class="faq-question w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
+                        <span>What if I don't like the design?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                        We build a preview first. You see it live, tell us what you want changed, and we tweak it
+                        until you're happy. No charge for revisions during the build process.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-gray-100 overflow-hidden">
+                    <button class="faq-question w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-50 transition-colors">
+                        <span>How do I contact you?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600 text-sm leading-relaxed">
+                        WhatsApp is fastest: <strong>1-868-343-5766</strong>. Message a programmer directly and tell us what
+                        you need. Or email <strong>richard.stufff@gmail.com</strong>. We respond within hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="py-12 bg-gray-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-bold text-sm">M</div>
+                    <span class="text-white font-bold">MiChlo<span class="text-indigo-400">Web</span></span>
+                </div>
+                <div class="flex items-center gap-6 text-sm text-gray-500">
+                    <span>San Fernando, Trinidad</span>
+                    <span class="hidden sm:inline">|</span>
+                    <a href="https://wa.me/18683435766" class="hover:text-indigo-400 transition-colors">1-868-343-5766</a>
+                    <span class="hidden sm:inline">|</span>
+                    <span>richard.stufff@gmail.com</span>
+                </div>
+                <div class="text-xs text-gray-600">
+                    &copy; 2026 MiChlo Web Solutions. Hand-coded with <i class="fas fa-heart text-rose-500"></i> in Trinidad.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

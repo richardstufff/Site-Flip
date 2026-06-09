@@ -1,0 +1,151 @@
+/* ==================== CUSTOM ANIMATIONS ==================== */
+
+/* Fade in up */
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+    animation: fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Slow pulse for background orbs */
+@keyframes pulse-slow {
+    0%, 100% { opacity: 0.4; transform: scale(1); }
+    50%      { opacity: 0.7; transform: scale(1.05); }
+}
+.animate-pulse-slow {
+    animation: pulse-slow 6s ease-in-out infinite;
+}
+
+/* Scroll indicator dot bounce */
+@keyframes scroll-dot {
+    0%, 100% { transform: translateY(0); opacity: 1; }
+    50%      { transform: translateY(6px); opacity: 0.3; }
+}
+.animate-scroll-dot {
+    animation: scroll-dot 1.5s ease-in-out infinite;
+}
+
+/* ==================== NAVBAR ==================== */
+
+/* When scrolled past hero */
+#navbar.scrolled {
+    background: rgba(3, 7, 18, 0.92) !important;
+    backdrop-filter: blur(24px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ==================== SMOOTH SCROLL ==================== */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ==================== SECTION REVEAL ==================== */
+.section-hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger children */
+.stagger-children > * {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.stagger-visible > *:nth-child(1) { transition-delay: 0.05s; }
+.stagger-visible > *:nth-child(2) { transition-delay: 0.1s; }
+.stagger-visible > *:nth-child(3) { transition-delay: 0.15s; }
+.stagger-visible > *:nth-child(4) { transition-delay: 0.2s; }
+.stagger-visible > *:nth-child(5) { transition-delay: 0.25s; }
+.stagger-visible > *:nth-child(6) { transition-delay: 0.3s; }
+.stagger-visible > * { opacity: 1; transform: translateY(0); }
+
+/* ==================== SERVICE CARDS ==================== */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.service-card:hover {
+    transform: translateY(-4px);
+}
+
+/* ==================== FAQ ==================== */
+.faq-question i {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.faq-item.active .faq-question i {
+    transform: rotate(180deg);
+}
+.faq-answer {
+    transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==================== WHATSAPP FLOATING BUTTON ==================== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 100;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.5);
+}
+
+/* ==================== FLOATING WHATSAPP LABEL ==================== */
+.whatsapp-label {
+    display: none;
+    position: fixed;
+    bottom: 92px;
+    right: 24px;
+    z-index: 100;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 12px 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    font-size: 14px;
+    color: #374151;
+    font-weight: 500;
+    max-width: 240px;
+    text-align: center;
+}
+.whatsapp-label.show {
+    display: block;
+    animation: fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 640px) {
+    .whatsapp-float {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+        bottom: 16px;
+        right: 16px;
+    }
+    .whatsapp-label {
+        right: 16px;
+        font-size: 13px;
+        padding: 10px 14px;
+    }
+}
